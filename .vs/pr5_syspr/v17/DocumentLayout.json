@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\st310-10\\Desktop\\pr5_syspr\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C50A2049-A910-4E83-A8BD-D7CE72C67EA2}|pr5_syspr\\pr5_syspr.vcxproj|C:\\Users\\st310-10\\Desktop\\pr5_syspr\\pr5_syspr\\pr5_syspr.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C50A2049-A910-4E83-A8BD-D7CE72C67EA2}|pr5_syspr\\pr5_syspr.vcxproj|solutionrelative:pr5_syspr\\pr5_syspr.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "pr5_syspr.cpp",
+              "DocumentMoniker": "C:\\Users\\st310-10\\Desktop\\pr5_syspr\\pr5_syspr\\pr5_syspr.cpp",
+              "RelativeDocumentMoniker": "pr5_syspr\\pr5_syspr.cpp",
+              "ToolTip": "C:\\Users\\st310-10\\Desktop\\pr5_syspr\\pr5_syspr\\pr5_syspr.cpp",
+              "RelativeToolTip": "pr5_syspr\\pr5_syspr.cpp",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAAAGkAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-08T07:37:55.739Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
